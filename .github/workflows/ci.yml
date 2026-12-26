@@ -9,6 +9,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: .
     strategy:
       matrix:
         python-version: ["3.11", "3.12"]
@@ -26,7 +28,8 @@ jobs:
       - name: Run tests
         run: pytest -v
       - name: Smoke-test the CLI
-        run: >-
-          python -m resumeiq.cli
-          --resume examples/sample_resume.txt
-          --jd examples/sample_job_description.txt
+        run: |
+          python -m resumeiq.cli examples/sample_resume.txt \
+            --jd examples/sample_job_description.txt \
+            --format json > /tmp/out.json
+          head -c 400 /tmp/out.json
