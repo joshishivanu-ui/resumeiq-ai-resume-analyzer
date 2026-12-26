@@ -1,0 +1,23 @@
+Software Engineer Intern — AI Products Team
+
+We are looking for a Software Engineer Intern to join our AI products team.
+You will build backend services and APIs that power machine learning
+features used by thousands of customers.
+
+Responsibilities:
+- Develop REST APIs using Python and FastAPI.
+- Build and maintain web interfaces with React and TypeScript.
+- Work with PostgreSQL and Redis for data storage and caching.
+- Containerize services with Docker and deploy on AWS.
+- Write unit tests and participate in code reviews using Git and GitHub.
+- Collaborate with ML engineers on LLM-powered features, embeddings and
+  RAG pipelines using LangChain.
+
+Requirements:
+- Strong Python and JavaScript skills.
+- Experience with React, FastAPI or Flask, and SQL databases.
+- Familiarity with Docker, Git, Linux and CI/CD pipelines.
+- Understanding of data structures, algorithms and OOP.
+- Bonus: machine learning, prompt engineering, Kubernetes, AWS.
+
+This is a remote internship for students graduating in 2026 or later.

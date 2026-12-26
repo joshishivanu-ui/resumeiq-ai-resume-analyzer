@@ -1,0 +1,55 @@
+Alex Carter
+Software Developer | alex.carter@example.com | +91 98765 43210
+linkedin.com/in/alexcarter | github.com/alexcarter
+
+Summary
+Software developer with experience building web applications, backend
+services and REST APIs using Python, JavaScript and React. Comfortable
+working in agile teams, writing clean tested code, and shipping features
+from design to deployment. Built and deployed full-stack projects
+with Flask, PostgreSQL and Docker. Interested in machine learning and
+AI-powered products.
+
+Skills
+Python, JavaScript, TypeScript, SQL, HTML, CSS, React, Flask, Node.js,
+PostgreSQL, MySQL, Firebase, Docker, Git, GitHub, REST APIs, Linux
+
+Experience
+Software Development Intern — TechNova Solutions (2025)
+- Built REST APIs with Flask and PostgreSQL serving 5000 users.
+- Developed a React dashboard that reduced manual reporting time by 40%.
+- Automated deployment with Docker and GitHub Actions CI/CD pipelines.
+- Wrote unit tests with pytest, increasing coverage from 45% to 82%.
+- Collaborated with designers and product managers in weekly agile sprints,
+  reviewed pull requests, and documented APIs for the frontend team.
+- Optimized slow database queries, cutting average response time by 300 ms.
+
+Projects
+TaskFlow — Team task management web app
+Built a full-stack application with React, Node.js and PostgreSQL featuring
+authentication, role-based access and real-time updates. Deployed on Vercel
+with Docker-based local development.
+
+Sentiment Analyzer — Machine learning text classifier
+Trained a scikit-learn model with Pandas and NumPy to classify product
+reviews, achieving 89% accuracy. Served predictions through a Flask REST API.
+
+E-Commerce Storefront
+Developed a responsive storefront with TypeScript, React and Firebase
+Firestore, including cart, checkout and payment simulation flows. Implemented form validation, protected routes and
+an admin panel for managing products and orders.
+
+Education
+B.Tech in Computer Science and Engineering, Example Institute of
+Technology (2022-2026). Relevant coursework: Data Structures, Algorithms,
+Database Management Systems, Operating Systems, Machine Learning.
+
+Achievements
+- Winner, Smart India Hackathon internal round (2025).
+- Certified in Python programming and cloud fundamentals.
+
+Volunteering
+- Mentored junior students in a campus coding club, running weekly
+  sessions on Python, Git and problem solving with data structures.
+- Organized a hackathon for 120 participants, handling registrations,
+  judging logistics and sponsor communication.
